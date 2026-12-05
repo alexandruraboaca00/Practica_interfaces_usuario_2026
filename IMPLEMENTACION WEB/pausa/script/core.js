@@ -1,8 +1,10 @@
 /* Pure functions shared by the interface and its regression tests. */
 (() => {
   'use strict';
+  // Funciones pequeñas compartidas por las vistas y las pruebas.
   const normalize = value => String(value ?? '').normalize('NFD').replace(/\p{M}/gu, '').toLocaleLowerCase();
   const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  // Las cifras y palabras con apóstrofo cuentan como una unidad.
   function wordCount(text) {
     return String(text ?? '').match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)?.length ?? 0;
   }
@@ -28,16 +30,19 @@
     return out + escapeHTML(value.slice(cursor));
   }
   function matches(article, query, category) {
+    // Primero se descarta por sección; después se busca en el contenido completo.
     if (category && category !== 'all' && article.category !== category) return false;
     const q = normalize(query).trim();
     return !q || normalize([article.title, article.excerpt, article.author, ...article.tags, bodyText(article)].join(' ')).includes(q);
   }
   function progress(top, bottom, viewportHeight) {
+    // Se recorta siempre a 0–100 aunque el artículo sea corto.
     const distance = bottom - top - viewportHeight;
     if (distance <= 0) return top <= 0 ? 100 : 0;
     return Math.max(0, Math.min(100, Math.round(-top / distance * 100)));
   }
   const defaults = () => ({version: 1, saved: [], theme: 'light', font: 'medium', language: 'es', comments: {}});
+  // No se confía en datos antiguos: solo se conservan valores reconocidos.
   function sanitizeState(raw, ids) {
     const state = defaults(), allowed = new Set(ids);
     if (!raw || typeof raw !== 'object') return state;
@@ -55,6 +60,7 @@
     }
     return state;
   }
+  // La validación devuelve fallos separados para cada campo.
   function validateComment(alias, message) {
     return {alias: alias.trim().length < 2 || alias.length > 40, message: message.trim().length < 1 || message.length > 500};
   }

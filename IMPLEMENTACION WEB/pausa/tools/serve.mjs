@@ -3,7 +3,8 @@ import {readFile,stat} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
 import path from 'node:path';
 
-// No build step or runtime dependency is required. Paths also work on GitHub Pages.
+// Ningún paso de compilación ni dependencia de tiempo de ejecución es necesario. 
+// Las rutas también funcionan en GitHub Pages.
 export function makeServer(root = fileURLToPath(new URL('../',import.meta.url))) {
   root=path.resolve(root);
   const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.png':'image/png','.jpg':'image/jpeg','.svg':'image/svg+xml','.json':'application/json; charset=utf-8','.txt':'text/plain; charset=utf-8'};

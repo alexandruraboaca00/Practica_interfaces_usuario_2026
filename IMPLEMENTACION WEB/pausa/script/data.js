@@ -1,5 +1,6 @@
 /* Original demonstration articles. Authorship names are fictional editorial bylines. */
 globalThis.PausaData = [
+  // Vida cotidiana y espacios urbanos.
   {
     id: 'ciudad', category: 'sociedad', author: 'Ana Ruiz', date: '2026-11-05', image: 'ciudad.png',
     alt: {es:'Escena ilustrativa de una calle mediterránea arbolada, con una terraza y una persona paseando.',en:'Illustrative scene of a tree-lined Mediterranean street, a café terrace and a person walking.'},
@@ -47,6 +48,7 @@ globalThis.PausaData = [
     }
   },
   {
+    // Cultura cercana.
     id:'museo',category:'cultura',author:'Lucía Moreno',date:'2026-11-08',image:'museo.jpg',tags:['arte','museo','barrio'],
     alt:{es:'Detalle de pintura abstracta con formas fluidas amarillas, azules y negras.',en:'Detail of abstract paint with flowing yellow, blue and black shapes.'},
     es:{title:'Lo que cuenta un museo de barrio',excerpt:'No siempre hace falta una gran colección para encontrar una historia que merezca quedarse contigo.',sections:[
@@ -61,6 +63,7 @@ globalThis.PausaData = [
     ]}
   },
   {
+    // Ciencia desde la ventana.
     id:'lluvia',category:'ciencia',author:'Daniel Vega',date:'2026-11-10',image:'lluvia.jpg',tags:['naturaleza','lluvia','bosque'],
     alt:{es:'Luz del sol entre árboles altos y vegetación de un bosque verde.',en:'Sunlight between tall trees and the green undergrowth of a forest.'},
     es:{title:'Ciencia para una tarde de lluvia',excerpt:'El agua, la tierra y ese olor conocido: una invitación a observar la naturaleza desde lo cotidiano.',sections:[
@@ -75,6 +78,7 @@ globalThis.PausaData = [
     ]}
   },
   {
+    // Pequeñas rutinas.
     id:'rituales',category:'vida',author:'Clara Martín',date:'2026-11-12',image:'rituales.jpg',tags:['café','lectura','calma'],
     alt:{es:'Una persona prepara café de filtro junto a una ventana.',en:'Someone preparing filter coffee beside a window.'},
     es:{title:'Rituales simples para una vida con menos ruido',excerpt:'Preparar un café, abrir un libro o dejar un hueco en el día. Lo pequeño también puede ser suficiente.',sections:[
@@ -89,6 +93,7 @@ globalThis.PausaData = [
     ]}
   },
   {
+    // Lectura y descubrimiento.
     id:'biblioteca',category:'cultura',author:'Lucía Moreno',date:'2026-11-15',image:'biblioteca.jpg',tags:['libros','biblioteca','lectura'],
     alt:{es:'Una pared de estanterías de madera llenas de libros.',en:'A wall of wooden bookshelves filled with books.'},
     es:{title:'Una biblioteca, muchas formas de quedarse',excerpt:'Hay lugares que permiten estar sin comprar nada. La biblioteca es uno de ellos.',sections:[
@@ -103,6 +108,7 @@ globalThis.PausaData = [
     ]}
   },
   {
+    // Viajes con calma.
     id:'paisaje',category:'sociedad',author:'Daniel Vega',date:'2026-11-18',image:'paisaje.jpg',tags:['paisaje','viaje','naturaleza'],
     alt:{es:'Vista desde una barca de madera hacia un lago tranquilo rodeado de montañas.',en:'View from a wooden boat across a calm lake surrounded by mountains.'},
     es:{title:'Mirar un paisaje sin intentar llevárselo',excerpt:'Entre hacer una foto y guardar el teléfono hay otra manera de recordar un lugar.',sections:[
